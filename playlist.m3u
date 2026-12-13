@@ -43,10 +43,6 @@ http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
 #EXTINF:-1,Неизвестная Россия
 https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
-#EXTINF:-1,Невский
-https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
-#EXTINF:-1,Шеф
-https://cdn-dvr.ntv.ru/Shef/index.m3u8
 #EXTINF:-1,Россия 1
 https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
 #EXTINF:-1,Россия 1 +2
@@ -59,37 +55,37 @@ https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
 https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
 #EXTINF:-1,РЕН ТВ
 http://185.23.80.23:8080/REN/index.m3u8
-#EXTINF:-1,ОТР
-http://flussonic.linkintel.ru/otr/index.m3u8
 #EXTINF:-1,2x2
 http://185.23.80.23:8080/2x2/index.m3u8
 #EXTINF:-1,Солнце
 https://tv.mediacdn.ru/live/solntse/playlist.m3u8
-#EXTINF:-1,Муз-ТВ
-http://46.32.176.50/muztv/index.m3u8
-#EXTINF:-1,ЧЕ! (1)
-http://dmi3y-tv.ru/hls/CH_CHE.m3u8
-#EXTINF:-1,ЧЕ! (2)
-http://77.235.1.19:8000/play/a072/index.m3u8
-#EXTINF:-1,СТС (1)
-http://dmi3y-tv.ru/hls/T2/CH_STS.m3u8
-#EXTINF:-1,СТС (2)
-http://94.230.128.107:8080/CTC/index.m3u8
 #EXTINF:-1,СТС International
 http://178.134.1.158:8081/CTC/index.m3u8
-#EXTINF:-1,ТНТ (1)
-http://dmi3y-tv.ru/hls/T2/CH_TNT.m3u8
-#EXTINF:-1,ТНТ (2)
-https://streaming.goodstream.cyou/live/38.m3u8
-#EXTINF:-1,ТНТ International
-http://178.134.1.158:8081/tnt/index.m3u8
-#EXTINF:-1,Домашний (1)
-http://dmi3y-tv.ru/hls/T2/CH_DOMASHNIY.m3u8
-#EXTINF:-1,Домашний (2)
-http://178.217.72.66:8080/Domashniy/index.m3u8
-#EXTINF:-1,Домашний International
-http://85.117.61.97:8000/play/a01i/index.m3u8
-#EXTINF:-1,ТВ-3 (1)
-http://dmi3y-tv.ru/hls/T2/CH_TV3.m3u8
-#EXTINF:-1,ТВ-3 (2)
-https://bl.uma.media/live/317846/HLS/4614144_3/2/1/playlist.m3u8
+#EXTINF:-1,НТВ +1
+https://cdn.ntv.ru/ntv1/playlist.m3u8
+#EXTINF:-1,НТВ HD
+https://cdn.ntv.ru/ntv0/playlist.m3u8
+#EXTINF:-1,НТВ Витрина
+https://cdn.ntv.ru/vitrina/index.m3u8
+#EXTINF:-1,ТВ 21
+http://178.134.1.158:8081/TVXXI/index.m3u8
+#EXTINF:-1,Т24
+http://178.134.1.158:8081/t24/index.m3u8
+#EXTINF:-1,Доктор
+http://178.134.1.158:8081/doktor/index.m3u8
+#EXTINF:-1,Ю ТВ
+http://178.134.1.158:8081/U/index.m3u8
+#EXTINF:-1,Пятый канал International
+http://178.134.1.158:8081/5channel/index.m3u8
+#EXTINF:-1,RTVI
+http://178.134.1.158:8081/rtvi/index.m3u8
+#EXTINF:-1,Дума ТВ
+http://185.23.80.23:8080/DumaTV/index.m3u8
+#EXTINF:-1,Домашний
+http://stream.mcquack.net/227/index.m3u8
+#EXTINF:-1,ТВ-3
+http://flussonic.linkintel.ru/tv-3/index.m3u8
+#EXTINF:-1,ТНТ4
+http://178.217.72.66:8080/TNT4/index.m3u8
+#EXTINF:-1,ОТР
+http://178.217.72.66:8080/OTR/index.m3u8
