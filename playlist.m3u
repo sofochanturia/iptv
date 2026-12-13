@@ -77,15 +77,5 @@ http://178.134.1.158:8081/doktor/index.m3u8
 http://178.134.1.158:8081/U/index.m3u8
 #EXTINF:-1,Пятый канал International
 http://178.134.1.158:8081/5channel/index.m3u8
-#EXTINF:-1,RTVI
-http://178.134.1.158:8081/rtvi/index.m3u8
 #EXTINF:-1,Дума ТВ
 http://185.23.80.23:8080/DumaTV/index.m3u8
-#EXTINF:-1,Домашний
-http://stream.mcquack.net/227/index.m3u8
-#EXTINF:-1,ТВ-3
-http://flussonic.linkintel.ru/tv-3/index.m3u8
-#EXTINF:-1,ТНТ4
-http://178.217.72.66:8080/TNT4/index.m3u8
-#EXTINF:-1,ОТР
-http://178.217.72.66:8080/OTR/index.m3u8
