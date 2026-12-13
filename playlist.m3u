@@ -9,41 +9,29 @@ https://cdn.ntv.ru/ntv7/playlist.m3u8
 https://cdn.ntv.ru/ntv-spb/index.m3u8
 #EXTINF:-1,НТВ Хит
 https://cdn.ntv.ru/th_hit/playlist.m3u8
-#EXTINF:-1,Звезда
-https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
-#EXTINF:-1,МИР
-http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
-#EXTINF:-1,ТВ Центр
-https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
-#EXTINF:-1,СТС
-http://iptv.ktkru.ru:8013/index.m3u8
-#EXTINF:-1,РЕН ТВ
-http://iptv.ktkru.ru:8011/index.m3u8
-#EXTINF:-1,Домашний
-http://iptv.ktkru.ru:8014/index.m3u8
-#EXTINF:-1,ТВ-3
-http://iptv.ktkru.ru:8015/index.m3u8
-#EXTINF:-1,Пятница!
-https://vod.tuva.ru/friday/index.m3u8
-#EXTINF:-1,Пятница! (2)
-http://iptv.ktkru.ru:8016/index.m3u8
-#EXTINF:-1,ТНТ
-http://45.153.24.78/TNT/index.m3u8
-#EXTINF:-1,Россия 1
-http://109.207.243.18/2/index.m3u8
 #EXTINF:-1,НТВ Сериал
 https://cdn.ntv.ru/th_serial/playlist.m3u8
 #EXTINF:-1,НТВ Право
 https://cdn.ntv.ru/th_pravo/playlist.m3u8
 #EXTINF:-1,НТВ Стиль
 https://cdn.ntv.ru/th_style/playlist.m3u8
-#EXTINF:-1,Первый канал (1)
-https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0-1k_v5.m3u8
-#EXTINF:-1,Первый канал (2)
+#EXTINF:-1,Звезда
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1,МИР
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1,ТВ Центр
+https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
+#EXTINF:-1,Пятница!
+https://vod.tuva.ru/friday/index.m3u8
+#EXTINF:-1,Первый канал
 http://178.217.49.7/1/index.m3u8
-#EXTINF:-1,Первый канал (3)
-http://45.153.24.78/1TV/index.m3u8
-#EXTINF:-1,Первый канал (4)
-https://edge1.1internet.tv/dash-live2/streams/1tv-dvr/1tvdash.mpd
-#EXTINF:-1,Первый канал (5)
-http://iptv.ktkru.ru:8001/index.m3u8
+#EXTINF:-1,Русский роман
+https://vod.tuva.ru/rusroman/index.m3u8
+#EXTINF:-1,КИНОТВ
+https://vod.tuva.ru/kinotv/index.m3u8
+#EXTINF:-1,НСТ
+https://vod.tuva.ru/nst/index.m3u8
+#EXTINF:-1,Наука
+https://vod.tuva.ru/nauka2/index.m3u8
+#EXTINF:-1,Матч! Ультра
+http://tv.tuva.ru/machtv/index.m3u8
