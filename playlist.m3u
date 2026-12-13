@@ -35,3 +35,61 @@ https://vod.tuva.ru/nst/index.m3u8
 https://vod.tuva.ru/nauka2/index.m3u8
 #EXTINF:-1,Матч! Ультра
 http://tv.tuva.ru/machtv/index.m3u8
+#EXTINF:-1,Моя Планета
+http://vod.tuva.ru/myplanet/index.m3u8
+#EXTINF:-1,Советское кино
+http://stitch.teletarget.ru/vintera/sovietmovie/index.m3u8
+#EXTINF:-1,Неизвестная Планета
+http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+#EXTINF:-1,Неизвестная Россия
+https://cdn.ntv.ru/unknown_russia/tracks-v1a1/playlist.m3u8
+#EXTINF:-1,Невский
+https://cdn-dvr.ntv.ru/Nevskiy/index.m3u8
+#EXTINF:-1,Шеф
+https://cdn-dvr.ntv.ru/Shef/index.m3u8
+#EXTINF:-1,Россия 1
+https://live.smotrim.ru/vgtrk/0/russia1-hd/index.m3u8
+#EXTINF:-1,Россия 1 +2
+https://stream.smotrim.ru/hls2/russia1_plus2/playlist_5.m3u8
+#EXTINF:-1,Россия 24
+https://stream.smotrim.ru/hls2/russia24_int/playlist_3.m3u8
+#EXTINF:-1,Москва 24
+https://stream.smotrim.ru/hls2/moscow_24/playlist_3.m3u8
+#EXTINF:-1,Москва. Доверие
+https://stream.smotrim.ru/hls2/doverie/playlist_3.m3u8
+#EXTINF:-1,РЕН ТВ
+http://185.23.80.23:8080/REN/index.m3u8
+#EXTINF:-1,ОТР
+http://flussonic.linkintel.ru/otr/index.m3u8
+#EXTINF:-1,2x2
+http://185.23.80.23:8080/2x2/index.m3u8
+#EXTINF:-1,Солнце
+https://tv.mediacdn.ru/live/solntse/playlist.m3u8
+#EXTINF:-1,Муз-ТВ
+http://46.32.176.50/muztv/index.m3u8
+#EXTINF:-1,ЧЕ! (1)
+http://dmi3y-tv.ru/hls/CH_CHE.m3u8
+#EXTINF:-1,ЧЕ! (2)
+http://77.235.1.19:8000/play/a072/index.m3u8
+#EXTINF:-1,СТС (1)
+http://dmi3y-tv.ru/hls/T2/CH_STS.m3u8
+#EXTINF:-1,СТС (2)
+http://94.230.128.107:8080/CTC/index.m3u8
+#EXTINF:-1,СТС International
+http://178.134.1.158:8081/CTC/index.m3u8
+#EXTINF:-1,ТНТ (1)
+http://dmi3y-tv.ru/hls/T2/CH_TNT.m3u8
+#EXTINF:-1,ТНТ (2)
+https://streaming.goodstream.cyou/live/38.m3u8
+#EXTINF:-1,ТНТ International
+http://178.134.1.158:8081/tnt/index.m3u8
+#EXTINF:-1,Домашний (1)
+http://dmi3y-tv.ru/hls/T2/CH_DOMASHNIY.m3u8
+#EXTINF:-1,Домашний (2)
+http://178.217.72.66:8080/Domashniy/index.m3u8
+#EXTINF:-1,Домашний International
+http://85.117.61.97:8000/play/a01i/index.m3u8
+#EXTINF:-1,ТВ-3 (1)
+http://dmi3y-tv.ru/hls/T2/CH_TV3.m3u8
+#EXTINF:-1,ТВ-3 (2)
+https://bl.uma.media/live/317846/HLS/4614144_3/2/1/playlist.m3u8
