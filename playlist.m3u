@@ -7,5 +7,31 @@ https://cdn.ntv.ru/ntv4/playlist.m3u8
 https://cdn.ntv.ru/ntv7/playlist.m3u8
 #EXTINF:-1,НТВ
 https://cdn.ntv.ru/ntv-spb/index.m3u8
-#EXTINF:-1,ЧЕ! - NEW
-http://77.235.1.19:8000/play/a072/index.m3u8
+#EXTINF:-1,ЧЕ!
+http://flussonic.linkintel.ru/che/index.m3u8
+#EXTINF:-1,ЧЕ! (2)
+http://31.148.48.15/Che/index.m3u8
+#EXTINF:-1,ЧЕ! (3)
+http://176.118.197.101/Che/index.m3u8
+#EXTINF:-1,НТВ Хит
+https://cdn.ntv.ru/th_hit/playlist.m3u8
+#EXTINF:-1,СТС
+http://ott-cdn.ucom.am/s52/04.m3u8
+#EXTINF:-1,ТНТ
+http://ott-cdn.ucom.am/s19/index.m3u8
+#EXTINF:-1,РЕН ТВ
+https://streaming.televizor-24-tochka.ru/live/14.m3u8
+#EXTINF:-1,ТВ-3
+https://streaming.televizor-24-tochka.ru/live/18.m3u8
+#EXTINF:-1,Пятница!
+https://streaming.televizor-24-tochka.ru/live/19.m3u8
+#EXTINF:-1,Домашний
+http://ott-cdn.ucom.am/s88/index.m3u8
+#EXTINF:-1,Звезда
+https://tvchannelstream1.tvzvezda.ru/cdn/tvzvezda/playlist.m3u8
+#EXTINF:-1,МИР
+http://hls.mirtv.cdnvideo.ru/mirtv-parampublish/mirtv_2500/playlist.m3u8
+#EXTINF:-1,ТВ Центр
+https://stitch.teletarget.ru/vintera/tvcsd/index.m3u8
+#EXTINF:-1,ОТР
+https://streaming.televizor-24-tochka.ru/live/12.m3u8
